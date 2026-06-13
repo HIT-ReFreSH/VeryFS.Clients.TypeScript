@@ -1,0 +1,16 @@
+{
+  "name": "@veryfs/client",
+  "version": "0.1.0",
+  "description": "TypeScript SDK for VeryFS",
+  "license": "MIT",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0"
+  }
+}
